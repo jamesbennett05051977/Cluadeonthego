@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "youtube-transcript": {
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://youtube-transcript-mcp.ergut.workers.dev/sse"
+      ]
+    },
+    "youtube-transcript-local": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@sinco-lab/mcp-youtube-transcript"
+      ]
+    },
+    "youtube-summarizer": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "nabid-pf-youtube-video-summarizer-mcp"
+      ]
+    }
+  }
+}
