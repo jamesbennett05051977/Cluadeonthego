@@ -20,6 +20,16 @@
         "-y",
         "nabid-pf-youtube-video-summarizer-mcp"
       ]
+    },
+    "pinecone": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@pinecone-database/mcp"
+      ],
+      "env": {
+        "PINECONE_API_KEY": "${PINECONE_API_KEY}"
+      }
     }
   }
 }
